@@ -1,0 +1,60 @@
+'''Bamboo planks''' are building blocks crafted with bamboo.
+
+{|
+| Name
+| Bamboo Planks
+|-
+| Image
+| <img src="https://github.com/Chikorita-Lover/Bamboo-Burnishes/blob/main/.github/WIKI_IMAGE/bamboo_planks.png">
+|-
+| Renewable
+| Yes
+|-
+| Stackable
+| Yes (64)
+|-
+| Blast resistance
+| 3
+|-
+| Breaking time
+| 2
+|-
+| Luminant
+| No
+|-
+| Flammable
+| Yes (5)
+|}
+
+== Obtaining ==
+=== Breaking ===
+Bamboo planks can be mined successfully with any tool and take two seconds to destroy.
+
+=== Crafting ===
+Bamboo planks can be crafted with four bamboo.
+
+== Usage ==
+Bamboo planks are decorative blocks. Despite being planks, they cannot be used in recipes of other planks, such as crafting bookshelves.
+
+=== Crafting ===
+Two [[Bamboo pillar|bamboo pillars]] can be crafted with two blocks of bamboo planks.
+
+== Data values ==
+=== ID ===
+{|
+| Name
+| Identifier
+| Block tags
+| Translation key
+|-
+| Bamboo Planks
+| bridge:bamboo_planks
+| wood
+| tile.bridge:bamboo_planks.name
+|}
+
+== History ==
+{|
+| [https://github.com/Chikorita-Lover/Bamboo-Burnishes/releases/tag/v1.0.0 v1.0.0]
+| Added bamboo planks.
+|}
