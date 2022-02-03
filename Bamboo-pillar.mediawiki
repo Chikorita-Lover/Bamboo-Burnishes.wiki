@@ -72,3 +72,6 @@ Bamboo pillars are decorative blocks. Bamboo pillars can be placed sideways, sim
 | [https://github.com/Chikorita-Lover/Bamboo-Burnishes/releases/tag/v1.0.0 v1.0.0]
 | Added bamboo pillars.
 |}
+
+== Trivia ==
+* Unique placing and stepping sounds for bamboo pillars exist, but are not assigned to the block. The sounds are bamboo placing and stepping sounds with lower treble.
