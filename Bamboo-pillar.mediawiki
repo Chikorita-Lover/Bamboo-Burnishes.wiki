@@ -1,0 +1,74 @@
+'''Bamboo pillars''' are decorative blocks crafted with [[bamboo planks]].
+
+{|
+| Name
+| Bamboo Pillar
+|-
+| Image
+| <img src="https://github.com/Chikorita-Lover/Bamboo-Burnishes/blob/main/.github/WIKI_IMAGE/bamboo_pillar.png">
+|-
+| Renewable
+| Yes
+|-
+| Stackable
+| Yes (64)
+|-
+| Blast resistance
+| 3
+|-
+| Breaking time
+| 2
+|-
+| Luminant
+| No
+|-
+| Flammable
+| Yes (5)
+|}
+
+== Obtaining ==
+=== Breaking ===
+A bamboo pillar can be mined successfully with any tool and takes two seconds to destroy.
+
+=== Crafting ===
+Two bamboo pillars can be crafted with two blocks of [[bamboo planks]].
+
+== Usage ==
+Bamboo pillars are decorative blocks. Bamboo pillars can be placed sideways, similar to logs.
+
+== Data values ==
+=== ID ===
+{|
+| Name
+| Identifier
+| Block tags
+| Translation key
+|-
+| Bamboo Pillar
+| bridge:bamboo_pillar
+| wood
+| tile.bridge:bamboo_pillar.name
+|}
+
+=== Block states ===
+{|
+| Name
+| Default value
+| Allowed values
+| Description
+|-
+| bridge:pillar_axis
+| 0
+| 0<br>
+1<br>
+2
+| 0: Oriented along y-axis<br>
+1: Oriented along z-axis<br>
+2: Oriented along x-axis
+|}
+
+== History ==
+{|
+| [https://github.com/Chikorita-Lover/Bamboo-Burnishes/releases/tag/v1.0.0 v1.0.0]
+| Added bamboo pillars.
+|}
