@@ -58,3 +58,6 @@ Two [[Bamboo pillar|bamboo pillars]] can be crafted with two blocks of bamboo pl
 | [https://github.com/Chikorita-Lover/Bamboo-Burnishes/releases/tag/v1.0.0 v1.0.0]
 | Added bamboo planks.
 |}
+
+== Trivia ==
+* Stepping sounds for bamboo planks exist, but are not assigned to the block. The sounds are identical to bamboo's stepping sounds.
