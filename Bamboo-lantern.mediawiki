@@ -1,0 +1,59 @@
+'''Bamboo lanterns''' are blocks that emit light.
+
+{|
+| Name
+| Bamboo Lantern
+|-
+| Image
+| <img src="https://github.com/Chikorita-Lover/Bamboo-Burnishes/blob/main/.github/WIKI_IMAGE/bamboo_lantern.png">
+|-
+| Renewable
+| Yes
+|-
+| Stackable
+| Yes (64)
+|-
+| Blast resistance
+| 3
+|-
+| Breaking time
+| 2
+|-
+| Luminant
+| Yes (15)
+|-
+| Flammable
+| No
+|}
+
+== Obtaining ==
+=== Breaking ===
+Bamboo lanterns can be mined successfully with any tool and take two seconds to destroy.
+
+=== Crafting ===
+A bamboo lantern can be crafted with four bamboo and a torch.
+
+== Usage ==
+Bamboo lanterns have a luminance of 15.
+
+Bamboo lanterns can be placed on the top or bottom surfaces of blocks. If a bamboo lantern's support is removed, it remains intact.
+
+== Data values ==
+=== ID ===
+{|
+| Name
+| Identifier
+| Block tags
+| Translation key
+|-
+| Bamboo Lantern
+| bridge:bamboo_lantern
+| wood
+| tile.bridge:bamboo_lantern.name
+|}
+
+== History ==
+{|
+| [https://github.com/Chikorita-Lover/Bamboo-Burnishes/releases/tag/v1.0.0 v1.0.0]
+| Added bamboo lanterns.
+|}
