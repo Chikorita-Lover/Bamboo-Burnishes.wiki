@@ -17,7 +17,7 @@
 | 3
 |-
 | Breaking time
-| 2
+| 2.25
 |-
 | Luminant
 | No
@@ -28,7 +28,7 @@
 
 == Obtaining ==
 === Breaking ===
-A bamboo pillar can be mined successfully with any tool and takes two seconds to destroy.
+A bamboo pillar can be mined successfully with any tool and takes 2.25 seconds to destroy.
 
 === Crafting ===
 Two bamboo pillars can be crafted with two blocks of [[bamboo planks]].
@@ -71,6 +71,9 @@ Bamboo pillars are decorative blocks. Bamboo pillars can be placed sideways, sim
 {|
 | [https://github.com/Chikorita-Lover/Bamboo-Burnishes/releases/tag/v1.0.0 v1.0.0]
 | Added bamboo pillars.
+|-
+| [https://github.com/Chikorita-Lover/Bamboo-Burnishes/releases/tag/v1.0.1 v1.0.1]
+| Bamboo pillar mining time has been decreased from 3 to 2.25 seconds.
 |}
 
 == Trivia ==
