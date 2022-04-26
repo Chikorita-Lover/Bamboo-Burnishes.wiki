@@ -17,7 +17,7 @@
 | 3
 |-
 | Breaking time
-| 2
+| 2.25
 |-
 | Luminant
 | Yes (15)
@@ -28,7 +28,7 @@
 
 == Obtaining ==
 === Breaking ===
-Bamboo lanterns can be mined successfully with any tool and take two seconds to destroy.
+Bamboo lanterns can be mined successfully with any tool and take 2.25 seconds to destroy.
 
 === Crafting ===
 A bamboo lantern can be crafted with four bamboo and a torch.
@@ -56,4 +56,8 @@ Bamboo lanterns can be placed on the top or bottom surfaces of blocks. If a bamb
 {|
 | [https://github.com/Chikorita-Lover/Bamboo-Burnishes/releases/tag/v1.0.0 v1.0.0]
 | Added bamboo lanterns.
+|-
+| [https://github.com/Chikorita-Lover/Bamboo-Burnishes/releases/tag/v1.0.1 v1.0.1]
+| Bamboo lantern mining time has been decreased from 3 to 2.25 seconds.<br>
+Bamboo lanterns no longer break when pushes by pistons.
 |}
