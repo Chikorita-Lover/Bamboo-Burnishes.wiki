@@ -17,7 +17,7 @@
 | 3
 |-
 | Breaking time
-| 2
+| 2.25
 |-
 | Luminant
 | No
@@ -28,10 +28,10 @@
 
 == Obtaining ==
 === Breaking ===
-Bamboo planks can be mined successfully with any tool and take two seconds to destroy.
+Bamboo planks can be mined successfully with any tool and take 2.25 seconds to destroy.
 
 === Crafting ===
-Bamboo planks can be crafted with four bamboo.
+Two blocks of bamboo planks can be crafted with four bamboo.
 
 == Usage ==
 Bamboo planks are decorative blocks. Despite being planks, they cannot be used in recipes of other planks, such as crafting bookshelves.
@@ -57,6 +57,10 @@ Two [[Bamboo pillar|bamboo pillars]] can be crafted with two blocks of bamboo pl
 {|
 | [https://github.com/Chikorita-Lover/Bamboo-Burnishes/releases/tag/v1.0.0 v1.0.0]
 | Added bamboo planks.
+|-
+| [https://github.com/Chikorita-Lover/Bamboo-Burnishes/releases/tag/v1.0.1 v1.0.1]
+| Bamboo planks mining time has been decreased from 3 to 2.25 seconds.<br>
+Recipe output increased from 1 to 2 bamboo planks.
 |}
 
 == Trivia ==
